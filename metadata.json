@@ -1,0 +1,6 @@
+{
+  "name": "BreatheWise AI",
+  "description": "Your personal guide to cleaner air with live city AQI monitoring, daily and family protection precautions, and an AI Air Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
